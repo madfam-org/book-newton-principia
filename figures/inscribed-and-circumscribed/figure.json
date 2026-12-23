@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "inscribed-and-circumscribed",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/262",
+  "minHeightPx": 502,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "number": {
+      "type": "number",
+      "min": 2,
+      "max": 60,
+      "default": 4,
+      "step": 1
+    },
+    "breadths": {
+      "type": "enum",
+      "values": [
+        "equal",
+        "unequal"
+      ],
+      "default": "equal"
+    }
+  },
+  "plates": [
+    {
+      "id": "four",
+      "label": {
+        "en": "Four parallelograms within the curve acE, and four about it.",
+        "es-MX": "Cuatro paralelogramos dentro de la curva acE y cuatro alrededor."
+      },
+      "params": {
+        "number": 4
+      },
+      "file": "plates/four.svg",
+      "format": "svg"
+    },
+    {
+      "id": "forty",
+      "label": {
+        "en": "Forty parallelograms: the two rows have almost met upon the curve.",
+        "es-MX": "Cuarenta paralelogramos: las dos filas casi se juntan en la curva."
+      },
+      "params": {
+        "number": 40
+      },
+      "file": "plates/forty.svg",
+      "format": "svg"
+    },
+    {
+      "id": "unequal",
+      "label": {
+        "en": "Unequal breadths. The parallelogram FAaf, on the greatest of them, is more than all the difference.",
+        "es-MX": "Anchos desiguales. El paralelogramo FAaf, sobre el mayor de ellos, es más que toda la diferencia."
+      },
+      "params": {
+        "number": 4,
+        "breadths": "unequal"
+      },
+      "file": "plates/unequal.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The figure AacE, bounded by a curve, with a row of parallelograms inside it and another that covers it. All that lies between the two rows would fill the first parallelogram, over the breadth AB. As the breadths are made less, that difference becomes less than any given space, and the curve lies between the two.",
+      "es-MX": "La figura AacE, cerrada por una curva, con una fila de paralelogramos adentro y otra que la cubre. Todo lo que queda entre las dos filas llenaría el primer paralelogramo, sobre el ancho AB. Al hacer menores los anchos, esa diferencia llega a ser menor que cualquier espacio dado, y la curva está entre las dos."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

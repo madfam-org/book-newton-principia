@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "areas-of-several-bodies",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/288",
+  "minHeightPx": 536,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "latus": {
+      "type": "number",
+      "min": 20,
+      "max": 150,
+      "default": 50,
+      "step": 1
+    },
+    "place": {
+      "type": "number",
+      "min": 0,
+      "max": 180,
+      "default": 40,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "half-the-latus",
+      "label": {
+        "en": "Two orbits about S, and the area that each body describes in the same time.",
+        "es-MX": "Dos órbitas alrededor de S, y el área que cada cuerpo recorre en el mismo tiempo."
+      },
+      "params": {},
+      "file": "plates/half-the-latus.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Two orbits about the same centre of force S. The dotted lines through S are their latera recta. The shaded parts are the areas that the two bodies describe in the same time. They are as the square roots of the latera recta, wherever in its orbit each body is.",
+      "es-MX": "Dos órbitas alrededor del mismo centro de fuerza S. Las líneas punteadas por S son sus lados rectos. Las partes sombreadas son las áreas que los dos cuerpos recorren en el mismo tiempo. Son como las raíces cuadradas de los lados rectos, en cualquier lugar de su órbita en que esté cada cuerpo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

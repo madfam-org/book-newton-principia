@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "parabola-and-its-focus",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "330/246",
+  "minHeightPx": 490,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "place": {
+      "type": "number",
+      "min": 70,
+      "max": 160,
+      "default": 146,
+      "step": 1
+    },
+    "arc": {
+      "type": "number",
+      "min": 4,
+      "max": 60,
+      "default": 52,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-parabola",
+      "label": {
+        "en": "The parabola with its focus S, the diameter PG, and the lines QR, QT and Qv.",
+        "es-MX": "La parábola con su foco S, el diámetro PG, y las líneas QR, QT y Qv."
+      },
+      "params": {},
+      "file": "plates/the-parabola.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A parabola with its vertex A and its focus S, the body in P and its next place Q. PG is the diameter through P. The strokes show the force to the focus, reciprocally as the square of the distance. When Q comes to P, the square of QT is equal to four times SA taken as many times as QR.",
+      "es-MX": "Una parábola con su vértice A y su foco S, el cuerpo en P y su lugar siguiente Q. PG es el diámetro que pasa por P. Los trazos muestran la fuerza hacia el foco, recíprocamente como el cuadrado de la distancia. Cuando Q llega a P, el cuadrado de QT es igual a cuatro veces SA tomada tantas veces como QR."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "two-forces-joined",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/200",
+  "minHeightPx": 420,
+  "maxPayloadKb": 32,
+  "parameters": {
+    "time": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 60,
+      "step": 1
+    },
+    "force": {
+      "type": "number",
+      "min": 30,
+      "max": 100,
+      "default": 75,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "diagonal",
+      "label": {
+        "en": "The parallelogram ABDC and its diagonal AD, the way of the body under both forces.",
+        "es-MX": "El paralelogramo ABDC y su diagonal AD, el camino del cuerpo con las dos fuerzas."
+      },
+      "params": {
+        "time": 100
+      },
+      "file": "plates/diagonal.svg",
+      "format": "svg"
+    },
+    {
+      "id": "on-the-way",
+      "label": {
+        "en": "Part of the way: the body has gone the same part of AB, of AC and of AD.",
+        "es-MX": "A medio camino: el cuerpo ha recorrido la misma parte de AB, de AC y de AD."
+      },
+      "params": {
+        "time": 60
+      },
+      "file": "plates/on-the-way.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The parallelogram ABDC. One force alone would carry the body from A to B, the other from A to C, in the same time. The body under both is always at the corner of a smaller parallelogram of the same shape, and so in the diagonal AD.",
+      "es-MX": "El paralelogramo ABDC. Una fuerza sola llevaría el cuerpo de A a B y la otra de A a C, en el mismo tiempo. Con las dos, el cuerpo está siempre en la esquina de un paralelogramo menor de la misma forma, y así en la diagonal AD."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

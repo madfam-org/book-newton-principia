@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "two-ranks",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "366/206",
+  "minHeightPx": 363,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "number": {
+      "type": "number",
+      "min": 2,
+      "max": 40,
+      "default": 4,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "four-and-four",
+      "label": {
+        "en": "Four parallelograms in each figure, each in the same ratio to its fellow.",
+        "es-MX": "Cuatro paralelogramos en cada figura, cada uno en la misma razón con su par."
+      },
+      "params": {},
+      "file": "plates/four-and-four.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Two figures, AacE and PprT, with the same number of parallelograms in each. The first on the left is to the first on the right as the second to the second, and so with all. The sums are then in that ratio; and as the parallelograms grow narrower the sums become the figures, which are in the same ratio.",
+      "es-MX": "Dos figuras, AacE y PprT, con igual número de paralelogramos en cada una. El primero de la izquierda es al primero de la derecha como el segundo al segundo, y así todos. Las sumas están entonces en esa razón; y al estrecharse los paralelogramos las sumas llegan a ser las figuras, que están en la misma razón."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "circle-and-any-centre",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/316",
+  "minHeightPx": 573,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "place": {
+      "type": "number",
+      "min": 20,
+      "max": 160,
+      "default": 42,
+      "step": 1
+    },
+    "off": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 58,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "off-the-middle",
+      "label": {
+        "en": "The centre of force S away from the middle, with the chord PV and the diameter VA.",
+        "es-MX": "El centro de fuerza S fuera del medio, con la cuerda PV y el diámetro VA."
+      },
+      "params": {},
+      "file": "plates/off-the-middle.svg",
+      "format": "svg"
+    },
+    {
+      "id": "in-the-circumference",
+      "label": {
+        "en": "S in the circumference itself: the force is reciprocally as the fifth power of SP.",
+        "es-MX": "S en la circunferencia misma: la fuerza es recíprocamente como la quinta potencia de SP."
+      },
+      "params": {
+        "off": 100,
+        "place": 34
+      },
+      "file": "plates/in-the-circumference.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A body P goes round a circle, drawn always to a point S that need not be its middle. PV is the chord through S and VA the diameter. The short strokes round the circle show the force at each place, longer where it is stronger. It is reciprocally as the square of SP and the cube of PV together. With S in the middle it is everywhere the same; with S near the circle it grows very great close to S.",
+      "es-MX": "Un cuerpo P recorre un círculo, atraído siempre hacia un punto S que no tiene que ser el medio. PV es la cuerda que pasa por S y VA el diámetro. Los trazos cortos alrededor del círculo muestran la fuerza en cada lugar, más largos donde es mayor. Es recíprocamente como el cuadrado de SP y el cubo de PV juntos. Con S en el medio es igual en todas partes; con S junto al círculo crece mucho cerca de S."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "equal-areas",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "350/296",
+  "minHeightPx": 535,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "parts": {
+      "type": "number",
+      "min": 1,
+      "max": 12,
+      "default": 1,
+      "step": 1
+    },
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 5,
+      "default": 5,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "five-times",
+      "label": {
+        "en": "Five equal times: the triangles SAB, SBC, SCD, SDE and SEF are equal.",
+        "es-MX": "Cinco tiempos iguales: los triángulos SAB, SBC, SCD, SDE y SEF son iguales."
+      },
+      "params": {},
+      "file": "plates/five-times.svg",
+      "format": "svg"
+    },
+    {
+      "id": "first-stroke",
+      "label": {
+        "en": "The first stroke. Without it the body would go to c; with it, to C.",
+        "es-MX": "El primer golpe. Sin él el cuerpo iría a c; con él, a C."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/first-stroke.svg",
+      "format": "svg"
+    },
+    {
+      "id": "many-strokes",
+      "label": {
+        "en": "Ten strokes in each time: the path is almost a curve, and the triangles are still equal.",
+        "es-MX": "Diez golpes en cada tiempo: el camino es casi una curva, y los triángulos siguen siendo iguales."
+      },
+      "params": {
+        "parts": 10
+      },
+      "file": "plates/many-strokes.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A body goes from A to B in one time. Left alone it would go on to c in the next; but in B it is struck towards the centre S, along BV, and goes to C. Then cC is parallel to SB, and the triangle SBC is equal to SBc, and so to SAB. The same is done in C, D and E, and all the triangles are equal. With more strokes in each time the sides become a curve, and the areas remain as the times.",
+      "es-MX": "Un cuerpo va de A a B en un tiempo. Solo, en el siguiente seguiría hasta c; pero en B recibe un golpe hacia el centro S, a lo largo de BV, y va a C. Entonces cC es paralela a SB, y el triángulo SBC es igual a SBc, y así a SAB. Lo mismo se hace en C, D y E, y todos los triángulos son iguales. Con más golpes en cada tiempo los lados se vuelven una curva, y las áreas siguen siendo como los tiempos."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

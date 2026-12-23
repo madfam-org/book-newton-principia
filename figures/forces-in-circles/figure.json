@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "forces-in-circles",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/304",
+  "minHeightPx": 603,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "outer": {
+      "type": "number",
+      "min": 1.2,
+      "max": 2.4,
+      "default": 2,
+      "step": 0.1
+    },
+    "time": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 40,
+      "step": 1
+    },
+    "power": {
+      "type": "enum",
+      "values": [
+        "none",
+        "half",
+        "one",
+        "sesqui",
+        "two"
+      ],
+      "default": "sesqui"
+    }
+  },
+  "plates": [
+    {
+      "id": "as-in-the-heavens",
+      "label": {
+        "en": "Times as in the planets: at twice the distance, a quarter of the force.",
+        "es-MX": "Tiempos como los de los planetas: al doble de distancia, un cuarto de la fuerza."
+      },
+      "params": {},
+      "file": "plates/as-in-the-heavens.svg",
+      "format": "svg"
+    },
+    {
+      "id": "equal-times",
+      "label": {
+        "en": "Equal times: at twice the distance, twice the force.",
+        "es-MX": "Tiempos iguales: al doble de distancia, el doble de fuerza."
+      },
+      "params": {
+        "power": "none"
+      },
+      "file": "plates/equal-times.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Two bodies go round the same centre S, each at its own steady speed. The arrows are the forces that hold them. If the times of a turn are equal the outer force is the greater; if they are as the square roots of the distances the forces are equal; if the squares of the times are as the cubes of the distances, as in the planets, the forces are reciprocally as the squares of the distances.",
+      "es-MX": "Dos cuerpos giran alrededor del mismo centro S, cada uno a su velocidad constante. Las flechas son las fuerzas que los retienen. Si los tiempos de una vuelta son iguales, la fuerza de afuera es la mayor; si son como las raíces cuadradas de las distancias, las fuerzas son iguales; si los cuadrados de los tiempos son como los cubos de las distancias, como en los planetas, las fuerzas son recíprocamente como los cuadrados de las distancias."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

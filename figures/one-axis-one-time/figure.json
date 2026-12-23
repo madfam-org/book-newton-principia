@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "one-axis-one-time",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "350/290",
+  "minHeightPx": 528,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "time": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 30,
+      "step": 1
+    },
+    "narrow": {
+      "type": "number",
+      "min": 0,
+      "max": 85,
+      "default": 60,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "three-tenths",
+      "label": {
+        "en": "An ellipse and a circle with equal greater axes: their bodies come round together.",
+        "es-MX": "Una elipse y un círculo de ejes mayores iguales: sus cuerpos completan la vuelta juntos."
+      },
+      "params": {},
+      "file": "plates/three-tenths.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "An ellipse and a circle about the same centre S, whose greater axes are equal, and a dotted circle of half that axis. The three bodies start together. The first two come round at the same moment, whatever the shape of the ellipse; the third takes less time, in the ratio of the square root of the cube of the axis.",
+      "es-MX": "Una elipse y un círculo alrededor del mismo centro S, cuyos ejes mayores son iguales, y un círculo punteado de la mitad de ese eje. Los tres cuerpos salen a la vez. Los dos primeros completan la vuelta en el mismo momento, sea cual sea la forma de la elipse; el tercero tarda menos, en la razón de la raíz cuadrada del cubo del eje."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

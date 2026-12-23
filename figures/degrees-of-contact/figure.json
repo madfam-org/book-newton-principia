@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "degrees-of-contact",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/236",
+  "minHeightPx": 467,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "power": {
+      "type": "number",
+      "min": 1.2,
+      "max": 4,
+      "default": 3,
+      "step": 0.1
+    },
+    "reach": {
+      "type": "number",
+      "min": 5,
+      "max": 100,
+      "default": 80,
+      "step": 5
+    }
+  },
+  "plates": [
+    {
+      "id": "cube",
+      "label": {
+        "en": "DB as the cube of AD, beside the dotted curve that bends as a circle does.",
+        "es-MX": "DB como el cubo de AD, junto a la curva punteada, que se dobla como un círculo."
+      },
+      "params": {},
+      "file": "plates/cube.svg",
+      "format": "svg"
+    },
+    {
+      "id": "three-halves",
+      "label": {
+        "en": "DB as the square root of the cube of AD: the curve falls faster than any circle.",
+        "es-MX": "DB como la raíz cuadrada del cubo de AD: la curva cae más aprisa que cualquier círculo."
+      },
+      "params": {
+        "power": 1.5,
+        "reach": 40
+      },
+      "file": "plates/three-halves.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The line AD touches in A two curves. The dotted one falls from it as the square of the distance, as a circle does. The other falls as the power that is chosen. With a power above two its fall, near A, becomes as small a part of the circle’s as we please, and no circle can pass between it and the tangent; with a power below two its fall becomes as many times the circle’s as we please.",
+      "es-MX": "La recta AD toca en A dos curvas. La punteada cae de ella como el cuadrado de la distancia, igual que un círculo. La otra cae como la potencia que se elija. Con una potencia mayor que dos, su caída cerca de A llega a ser una parte tan pequeña de la del círculo como se quiera, y ningún círculo pasa entre ella y la tangente; con una menor que dos, su caída llega a ser tantas veces la del círculo como se quiera."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

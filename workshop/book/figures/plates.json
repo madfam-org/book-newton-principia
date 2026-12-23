@@ -1,0 +1,128 @@
+{
+ "shot-from-a-mountain": [
+  "falling",
+  "going-round"
+ ],
+ "water-in-a-vessel": [
+  "vessel-turns",
+  "both-turn"
+ ],
+ "two-forces-joined": [
+  "diagonal",
+  "on-the-way"
+ ],
+ "wheel-and-weights": [
+  "unequal-arms",
+  "short-arm"
+ ],
+ "weight-on-a-plane": [
+  "cord-and-plane",
+  "cord-along-the-plane"
+ ],
+ "path-of-a-projectile": [
+  "parabola",
+  "on-the-way"
+ ],
+ "two-pendulums": [
+  "before",
+  "after"
+ ],
+ "earth-cut-in-two": [
+  "equal-parts"
+ ],
+ "inscribed-and-circumscribed": [
+  "four",
+  "forty",
+  "unequal"
+ ],
+ "two-ranks": [
+  "four-and-four"
+ ],
+ "vanishing-arc": [
+  "wide-arc",
+  "narrow-arc",
+  "least-arc"
+ ],
+ "lines-about-the-arc": [
+  "wide",
+  "narrow"
+ ],
+ "areas-and-squares": [
+  "wide",
+  "near-the-start"
+ ],
+ "angle-of-contact": [
+  "far",
+  "near"
+ ],
+ "degrees-of-contact": [
+  "cube",
+  "three-halves"
+ ],
+ "equal-areas": [
+  "five-times",
+  "first-stroke",
+  "many-strokes"
+ ],
+ "forces-in-circles": [
+  "as-in-the-heavens",
+  "equal-times"
+ ],
+ "finding-the-centre": [
+  "the-centre",
+  "perpendiculars"
+ ],
+ "measure-of-force": [
+  "the-lines",
+  "arc-made-less"
+ ],
+ "circle-and-any-centre": [
+  "off-the-middle",
+  "in-the-circumference"
+ ],
+ "two-centres": [
+  "the-two"
+ ],
+ "parallel-forces": [
+  "half-circle"
+ ],
+ "spiral": [
+  "first-place",
+  "farther-in"
+ ],
+ "ellipse-and-its-centre": [
+  "the-ellipse",
+  "at-the-short-axis"
+ ],
+ "ellipse-and-its-focus": [
+  "the-ellipse",
+  "near-the-focus"
+ ],
+ "hyperbola-and-its-focus": [
+  "the-hyperbola"
+ ],
+ "tangent-of-the-parabola": [
+  "mean"
+ ],
+ "parabola-and-its-focus": [
+  "the-parabola"
+ ],
+ "areas-of-several-bodies": [
+  "half-the-latus"
+ ],
+ "one-axis-one-time": [
+  "three-tenths"
+ ],
+ "speed-and-perpendicular": [
+  "far-from-the-focus",
+  "near-the-focus"
+ ],
+ "orbit-from-a-throw": [
+  "ellipse",
+  "circle",
+  "hyperbola"
+ ],
+ "any-centre-in-an-ellipse": [
+  "any-centre"
+ ]
+}

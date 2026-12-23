@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "lines-about-the-arc",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/170",
+  "minHeightPx": 334,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "arc": {
+      "type": "number",
+      "min": 1,
+      "max": 42,
+      "default": 36,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "wide",
+      "label": {
+        "en": "The abscissas AD, AE, BF and BG about the arc ACB.",
+        "es-MX": "Las abscisas AD, AE, BF y BG alrededor del arco ACB."
+      },
+      "params": {},
+      "file": "plates/wide.svg",
+      "format": "svg"
+    },
+    {
+      "id": "narrow",
+      "label": {
+        "en": "With a small arc the lines are nearly equal to it.",
+        "es-MX": "Con un arco pequeño las líneas son casi iguales a él."
+      },
+      "params": {
+        "arc": 9
+      },
+      "file": "plates/narrow.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The arc ACB and its tangent AD. BF is parallel to the tangent and is cut by lines from A in F and G; lines from B cut the tangent in E and D. When B is far from A the lengths AD, AE, BF, BG, the chord and the arc differ; as B comes to A each of them is to any other as one to one.",
+      "es-MX": "El arco ACB y su tangente AD. BF es paralela a la tangente y la cortan en F y G unas rectas desde A; unas rectas desde B cortan la tangente en E y D. Cuando B está lejos de A los largos AD, AE, BF, BG, la cuerda y el arco son distintos; al llegar B a A cada uno es a cualquier otro como uno a uno."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

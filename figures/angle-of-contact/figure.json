@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "angle-of-contact",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "330/326",
+  "minHeightPx": 553,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "reach": {
+      "type": "number",
+      "min": 6,
+      "max": 130,
+      "default": 116,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "far",
+      "label": {
+        "en": "The falls BD and bd from the tangent, with the lines BG and bg square to the chords.",
+        "es-MX": "Las caídas BD y bd desde la tangente, con las rectas BG y bg perpendiculares a las cuerdas."
+      },
+      "params": {},
+      "file": "plates/far.svg",
+      "format": "svg"
+    },
+    {
+      "id": "near",
+      "label": {
+        "en": "Nearer to A: G and g have almost come to J.",
+        "es-MX": "Más cerca de A: G y g casi han llegado a J."
+      },
+      "params": {
+        "reach": 48
+      },
+      "file": "plates/near.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The curve AB leaves its tangent AD in A. BG is drawn square to the chord AB and meets AG, square to the tangent, in G; bg and g are drawn in the same way for a nearer point b. The square of each chord is AG taken as many times as BD. As B and b come to A, G and g come to J, and the falls BD and bd are as the squares of the chords.",
+      "es-MX": "La curva AB deja en A a su tangente AD. BG se traza perpendicular a la cuerda AB y encuentra a AG, perpendicular a la tangente, en G; bg y g se trazan igual para un punto b más cercano. El cuadrado de cada cuerda es AG tomada tantas veces como BD. Al llegar B y b a A, G y g llegan a J, y las caídas BD y bd son como los cuadrados de las cuerdas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

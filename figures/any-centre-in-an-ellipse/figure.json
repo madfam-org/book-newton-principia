@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "any-centre-in-an-ellipse",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "344/300",
+  "minHeightPx": 547,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "place": {
+      "type": "number",
+      "min": 95,
+      "max": 165,
+      "default": 116,
+      "step": 1
+    },
+    "off": {
+      "type": "number",
+      "min": -70,
+      "max": 80,
+      "default": 56,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "any-centre",
+      "label": {
+        "en": "The ellipse with its centre C, a centre of force R, and CG parallel to RP.",
+        "es-MX": "La elipse con su centro C, un centro de fuerza R, y CG paralela a RP."
+      },
+      "params": {},
+      "file": "plates/any-centre.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "An ellipse with its centre C, described by a body P that is drawn to any point R. CG is drawn from C parallel to RP and meets the tangent in G. The force is as the cube of CG divided by the square of RP. The strokes show it round the orbit. With R in C, CG and RP are equal and the force is as the distance; with R in a focus, CG never changes and the force is reciprocally as the square of the distance.",
+      "es-MX": "Una elipse de centro C, recorrida por un cuerpo P atraído hacia un punto R cualquiera. CG se traza desde C paralela a RP y encuentra la tangente en G. La fuerza es como el cubo de CG dividido entre el cuadrado de RP. Los trazos la muestran alrededor de la órbita. Con R en C, CG y RP son iguales y la fuerza es como la distancia; con R en un foco, CG no cambia nunca y la fuerza es recíprocamente como el cuadrado de la distancia."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

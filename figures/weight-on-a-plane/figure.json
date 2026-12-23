@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "weight-on-a-plane",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/280",
+  "minHeightPx": 525,
+  "maxPayloadKb": 32,
+  "parameters": {
+    "slope": {
+      "type": "number",
+      "min": 15,
+      "max": 60,
+      "default": 42,
+      "step": 1
+    },
+    "cord": {
+      "type": "number",
+      "min": 20,
+      "max": 85,
+      "default": 66,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "cord-and-plane",
+      "label": {
+        "en": "The weight pH parted between the cord, as pN, and the oblique plane, as HN.",
+        "es-MX": "El peso pH repartido entre la cuerda, como pN, y el plano inclinado, como HN."
+      },
+      "params": {},
+      "file": "plates/cord-and-plane.svg",
+      "format": "svg"
+    },
+    {
+      "id": "cord-along-the-plane",
+      "label": {
+        "en": "The cord drawn along the plane: it bears its least.",
+        "es-MX": "La cuerda tendida a lo largo del plano: carga lo menos posible."
+      },
+      "params": {
+        "slope": 35,
+        "cord": 35
+      },
+      "file": "plates/cord-along-the-plane.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The weight p rests on the oblique plane pG and hangs by the cord pN. The upright line pH is its weight. HN is drawn square to the plane: then pN is what the cord bears and HN what the plane bears. The dotted line pQ is the plane, square to the cord, that would do the work of the cord.",
+      "es-MX": "El peso p descansa en el plano inclinado pG y cuelga de la cuerda pN. La línea vertical pH es su peso. HN se traza perpendicular al plano: entonces pN es lo que carga la cuerda y HN lo que carga el plano. La línea punteada pQ es el plano, perpendicular a la cuerda, que haría el trabajo de la cuerda."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

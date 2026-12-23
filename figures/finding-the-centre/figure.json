@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "finding-the-centre",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/286",
+  "minHeightPx": 533,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "where": {
+      "type": "number",
+      "min": -90,
+      "max": 40,
+      "default": -70,
+      "step": 1
+    },
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 3,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-centre",
+      "label": {
+        "en": "The perpendiculars PA, QB, RC, the lines AD, DBE, EC, and the centre S where TD and VE meet.",
+        "es-MX": "Las perpendiculares PA, QB, RC, las rectas AD, DBE, EC, y el centro S donde se encuentran TD y VE."
+      },
+      "params": {},
+      "file": "plates/the-centre.svg",
+      "format": "svg"
+    },
+    {
+      "id": "perpendiculars",
+      "label": {
+        "en": "The tangents in P, Q and R, and the perpendiculars raised on them.",
+        "es-MX": "Las tangentes en P, Q y R, y las perpendiculares levantadas en ellas."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/perpendiculars.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "An orbit with its tangents in P, Q and R, which meet in T and V. On each tangent a perpendicular is raised, longer where the body is slower. Lines through their ends A, B, C, parallel to the tangents, meet in D and E. The lines TD and VE meet in S, the centre of the force.",
+      "es-MX": "Una órbita con sus tangentes en P, Q y R, que se encuentran en T y V. En cada tangente se levanta una perpendicular, más larga donde el cuerpo va más despacio. Las rectas por sus extremos A, B, C, paralelas a las tangentes, se encuentran en D y E. Las rectas TD y VE se encuentran en S, el centro de la fuerza."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "speed-and-perpendicular",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "332/300",
+  "minHeightPx": 561,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "place": {
+      "type": "number",
+      "min": 0,
+      "max": 180,
+      "default": 56,
+      "step": 1
+    },
+    "narrow": {
+      "type": "number",
+      "min": 5,
+      "max": 75,
+      "default": 45,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "far-from-the-focus",
+      "label": {
+        "en": "P far from the focus: SY is long and the speed small.",
+        "es-MX": "P lejos del foco: SY es larga y la velocidad pequeña."
+      },
+      "params": {},
+      "file": "plates/far-from-the-focus.svg",
+      "format": "svg"
+    },
+    {
+      "id": "near-the-focus",
+      "label": {
+        "en": "P near the focus: SY is short and the speed great.",
+        "es-MX": "P cerca del foco: SY es corta y la velocidad grande."
+      },
+      "params": {
+        "place": 150
+      },
+      "file": "plates/near-the-focus.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A body P in an ellipse about the focus S. SY is the perpendicular from the focus to the tangent, and the arrow PR is the speed. In one orbit the speed is reciprocally as SY: where SY is long the body is slow, and where it is short the body is swift. Between orbits the square root of the latus rectum enters too.",
+      "es-MX": "Un cuerpo P en una elipse alrededor del foco S. SY es la perpendicular del foco a la tangente, y la flecha PR es la velocidad. En una misma órbita la velocidad es recíprocamente como SY: donde SY es larga el cuerpo va despacio, y donde es corta va aprisa. Entre órbitas distintas entra además la raíz cuadrada del lado recto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

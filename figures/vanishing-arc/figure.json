@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "vanishing-arc",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "350/268",
+  "minHeightPx": 454,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "arc": {
+      "type": "number",
+      "min": 1,
+      "max": 60,
+      "default": 46,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "wide-arc",
+      "label": {
+        "en": "A wide arc ACB: chord, arc and tangent are plainly unequal.",
+        "es-MX": "Un arco ACB amplio: la cuerda, el arco y la tangente son claramente desiguales."
+      },
+      "params": {
+        "arc": 46
+      },
+      "file": "plates/wide-arc.svg",
+      "format": "svg"
+    },
+    {
+      "id": "narrow-arc",
+      "label": {
+        "en": "A narrow arc. In the figure kept large, chord, arc and tangent lie close together.",
+        "es-MX": "Un arco estrecho. En la figura que se conserva grande, la cuerda, el arco y la tangente casi se juntan."
+      },
+      "params": {
+        "arc": 16
+      },
+      "file": "plates/narrow-arc.svg",
+      "format": "svg"
+    },
+    {
+      "id": "least-arc",
+      "label": {
+        "en": "The arc has almost vanished; the triangles rAb, rAcb and rAd have almost become one.",
+        "es-MX": "El arco casi se ha desvanecido; los triángulos rAb, rAcb y rAd casi son uno solo."
+      },
+      "params": {
+        "arc": 3
+      },
+      "file": "plates/least-arc.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The arc ACB with its chord AB, its tangent AD and the secant RBD, in heavy lines, near A. In light lines, the same figure magnified so that Ad keeps its length. As B comes to A the small figure vanishes and the large one does not: its arc, chord and tangent close upon each other, and the three triangles become one.",
+      "es-MX": "El arco ACB con su cuerda AB, su tangente AD y la secante RBD, en líneas gruesas, junto a A. En líneas delgadas, la misma figura agrandada de modo que Ad conserve su largo. Al llegar B a A la figura pequeña se desvanece y la grande no: su arco, su cuerda y su tangente se cierran uno sobre otro, y los tres triángulos se vuelven uno."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

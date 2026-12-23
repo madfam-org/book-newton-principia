@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "two-pendulums",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/212",
+  "minHeightPx": 512,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "swing": {
+      "type": "number",
+      "min": 4,
+      "max": 16,
+      "default": 12,
+      "step": 1
+    },
+    "other": {
+      "type": "number",
+      "min": 4,
+      "max": 20,
+      "default": 6,
+      "step": 1
+    },
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 2,
+      "default": 2,
+      "step": 1
+    },
+    "stuff": {
+      "type": "enum",
+      "values": [
+        "wool",
+        "glass",
+        "hard",
+        "soft"
+      ],
+      "default": "wool"
+    }
+  },
+  "plates": [
+    {
+      "id": "before",
+      "label": {
+        "en": "A is drawn aside to T; B hangs at rest.",
+        "es-MX": "A se aparta hasta T; B cuelga quieta."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/before.svg",
+      "format": "svg"
+    },
+    {
+      "id": "after",
+      "label": {
+        "en": "After the stroke A rises to t and B to l. Their motions together are what A had before.",
+        "es-MX": "Después del golpe A sube a t y B a l. Sus movimientos juntos son el que A tenía antes."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/after.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Two balls hang side by side from C and D. A is let go from T and strikes B at rest. The chord of each arc measures the speed at the lowest point. The motion is the weight taken as many times as the speed: what A loses B gains, whatever the balls are made of. With wool they part at five ninths of the speed with which they met, and with glass at fifteen sixteenths, as in the text. The resistance of the air, which Newton allows for with the letters R, S and V, is left out here.",
+      "es-MX": "Dos bolas cuelgan juntas de C y D. A se suelta desde T y golpea a B, que está quieta. La cuerda de cada arco mide la velocidad en el punto más bajo. El movimiento es el peso tomado tantas veces como la velocidad: lo que A pierde lo gana B, sean de lo que sean las bolas. Las de lana se separan con cinco novenos de la velocidad con que se encontraron, y las de vidrio con quince dieciseisavos, como dice el texto. La resistencia del ayre, que Newton descuenta con las letras R, S y V, aquí se omite."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

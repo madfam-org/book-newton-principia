@@ -1,0 +1,16 @@
+slug: newton-principia
+title: The Mathematical Principles of Natural Philosophy
+subtitle: The Definitions, the Laws of Motion, and the first three Sections of Book I
+primaryLocale: en
+locales: [en]
+contributors:
+  - { name: Isaac Newton, role: author }
+  - { name: Andrew Motte, role: translator }
+contents:
+  - np-900
+  - np-901
+  - np-010
+  - np-020
+  - np-030
+  - np-040
+  - np-050

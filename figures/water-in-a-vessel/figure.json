@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "water-in-a-vessel",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/268",
+  "minHeightPx": 464,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 3,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "vessel-turns",
+      "label": {
+        "en": "The vessel turns and the water does not yet: the water stays flat.",
+        "es-MX": "El vaso gira y el agua todavía no: el agua sigue plana."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/vessel-turns.svg",
+      "format": "svg"
+    },
+    {
+      "id": "both-turn",
+      "label": {
+        "en": "The water turns with the vessel: it sinks in the middle and climbs the sides.",
+        "es-MX": "El agua gira con el vaso: baja en el centro y sube por los lados."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/both-turn.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A vessel half full of water hangs by a twisted cord, seen cut through the middle, in four moments. While only the vessel turns the water stays flat; as the water takes up the turning it sinks in the middle and climbs the sides; when both turn together it is most hollow. The hollow follows the true turning of the water, and not its motion against the vessel.",
+      "es-MX": "Un vaso con agua hasta la mitad cuelga de una cuerda torcida, visto en corte, en cuatro momentos. Mientras sólo gira el vaso el agua sigue plana; al tomar el giro baja en el centro y sube por los lados; cuando los dos giran juntos es cuando está más honda. El hueco sigue al giro verdadero del agua, y no a su movimiento respecto del vaso."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

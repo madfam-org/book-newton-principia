@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "tangent-of-the-parabola",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "330/208",
+  "minHeightPx": 393,
+  "maxPayloadKb": 32,
+  "parameters": {
+    "place": {
+      "type": "number",
+      "min": 40,
+      "max": 150,
+      "default": 138,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "mean",
+      "label": {
+        "en": "The perpendicular SN, a mean between PS and SA.",
+        "es-MX": "La perpendicular SN, media proporcional entre PS y SA."
+      },
+      "params": {},
+      "file": "plates/mean.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A parabola with its vertex A and its focus S. The tangent in P meets the axis in M, and SN is the perpendicular let fall on it from the focus. N is always on the line that touches the parabola in A. PS is to SN as SN is to SA.",
+      "es-MX": "Una parábola con su vértice A y su foco S. La tangente en P encuentra el eje en M, y SN es la perpendicular bajada a ella desde el foco. N está siempre en la recta que toca a la parábola en A. PS es a SN como SN es a SA."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "wheel-and-weights",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/310",
+  "minHeightPx": 519,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "arm": {
+      "type": "number",
+      "min": 35,
+      "max": 95,
+      "default": 62,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "unequal-arms",
+      "label": {
+        "en": "The weights A and P on the unequal arms OK and OL. The part DC of the weight DA turns the wheel.",
+        "es-MX": "Los pesos A y P en los brazos desiguales OK y OL. La parte DC del peso DA mueve la rueda."
+      },
+      "params": {},
+      "file": "plates/unequal-arms.svg",
+      "format": "svg"
+    },
+    {
+      "id": "short-arm",
+      "label": {
+        "en": "A shorter arm OK: less of the weight A turns the wheel, and a smaller weight P holds it.",
+        "es-MX": "Un brazo OK más corto: menos del peso A mueve la rueda, y un peso P menor lo detiene."
+      },
+      "params": {
+        "arm": 38
+      },
+      "file": "plates/short-arm.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A wheel with centre O. The weight A hangs by the cord MA at the distance OK from the centre, and the weight P by the cord NP at the greater distance OL. The weight A, drawn as DA, is parted into AC, which only pulls the spoke OD away from the centre, and DC, which turns the wheel. DC is to DA as OK is to OL, and so are the weights P and A when neither moves the other.",
+      "es-MX": "Una rueda de centro O. El peso A cuelga de la cuerda MA a la distancia OK del centro, y el peso P de la cuerda NP a la distancia mayor OL. El peso A, dibujado como DA, se parte en AC, que sólo aleja el rayo OD del centro, y DC, que mueve la rueda. DC es a DA como OK a OL, y así son los pesos P y A cuando ninguno mueve al otro."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

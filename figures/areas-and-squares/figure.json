@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "areas-and-squares",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "350/286",
+  "minHeightPx": 477,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "side": {
+      "type": "number",
+      "min": 2,
+      "max": 88,
+      "default": 46,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "wide",
+      "label": {
+        "en": "The areas ABD and ACE under the curve, and the same figure kept large.",
+        "es-MX": "Las áreas ABD y ACE bajo la curva, y la misma figura conservada en grande."
+      },
+      "params": {},
+      "file": "plates/wide.svg",
+      "format": "svg"
+    },
+    {
+      "id": "near-the-start",
+      "label": {
+        "en": "Close to A: the large curve Abc almost lies on its tangent Ag.",
+        "es-MX": "Cerca de A: la curva grande Abc casi descansa en su tangente Ag."
+      },
+      "params": {
+        "side": 14
+      },
+      "file": "plates/near-the-start.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The line AE and the curve ABC, with the ordinates DB and EC, in heavy lines. In light lines, the same figure magnified so that Ae keeps its length, with the tangent Ag. As B and C come to A, the large curve closes upon its tangent, the areas become triangles, and their ratio becomes that of the squares of the sides. If AE is taken for a time and EC for the speed gained in it, the areas are the spaces described.",
+      "es-MX": "La recta AE y la curva ABC, con las ordenadas DB y EC, en líneas gruesas. En líneas delgadas, la misma figura agrandada de modo que Ae conserve su largo, con la tangente Ag. Al llegar B y C a A, la curva grande se cierra sobre su tangente, las áreas se vuelven triángulos y su razón se vuelve la de los cuadrados de los lados. Si AE se toma por un tiempo y EC por la velocidad ganada en él, las áreas son los espacios recorridos."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

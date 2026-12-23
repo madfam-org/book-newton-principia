@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "hyperbola-and-its-focus",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "330/352",
+  "minHeightPx": 634,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "place": {
+      "type": "number",
+      "min": 55,
+      "max": 115,
+      "default": 92,
+      "step": 1
+    },
+    "arc": {
+      "type": "number",
+      "min": 4,
+      "max": 50,
+      "default": 44,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-hyperbola",
+      "label": {
+        "en": "The hyperbola with its foci S and H; EP is equal to the half-axis AC.",
+        "es-MX": "La hipérbola con sus focos S y H; EP es igual al semieje AC."
+      },
+      "params": {},
+      "file": "plates/the-hyperbola.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "An hyperbola with its foci S and H and its centre C, the body in P on the branch about S, and its next place Q. DK is parallel to the tangent, and meets SP, produced, in E: EP is always equal to the half-axis AC. The strokes show the force to the focus S, reciprocally as the square of the distance.",
+      "es-MX": "Una hipérbola con sus focos S y H y su centro C, el cuerpo en P sobre la rama que rodea a S, y su lugar siguiente Q. DK es paralela a la tangente y encuentra a SP, prolongada, en E: EP es siempre igual al semieje AC. Los trazos muestran la fuerza hacia el foco S, recíprocamente como el cuadrado de la distancia."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

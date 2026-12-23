@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "measure-of-force",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/214",
+  "minHeightPx": 438,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "arc": {
+      "type": "number",
+      "min": 2,
+      "max": 45,
+      "default": 20,
+      "step": 1
+    },
+    "place": {
+      "type": "number",
+      "min": 15,
+      "max": 110,
+      "default": 44,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-lines",
+      "label": {
+        "en": "The lines QR and QT, by which the force in P is measured, and the perpendicular SY.",
+        "es-MX": "Las líneas QR y QT, con que se mide la fuerza en P, y la perpendicular SY."
+      },
+      "params": {},
+      "file": "plates/the-lines.svg",
+      "format": "svg"
+    },
+    {
+      "id": "arc-made-less",
+      "label": {
+        "en": "The arc PQ made less.",
+        "es-MX": "El arco PQ, más pequeño."
+      },
+      "params": {
+        "arc": 8
+      },
+      "file": "plates/arc-made-less.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A body P in an orbit about S, and the next place Q. ZPR touches the orbit in P. QR, parallel to SP, is how far the force has drawn the body from the tangent; QT, square to SP, gives with SP the area described, which is the time. The square of the time divided by QR measures how weak the force is, when Q comes to P. SY is the perpendicular from the centre to the tangent.",
+      "es-MX": "Un cuerpo P en una órbita alrededor de S, y el lugar siguiente Q. ZPR toca la órbita en P. QR, paralela a SP, es cuánto ha apartado la fuerza al cuerpo de la tangente; QT, perpendicular a SP, da con SP el área recorrida, que es el tiempo. El cuadrado del tiempo dividido entre QR mide qué tan débil es la fuerza, cuando Q llega a P. SY es la perpendicular del centro a la tangente."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

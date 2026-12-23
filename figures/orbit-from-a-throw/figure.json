@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "orbit-from-a-throw",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "350/300",
+  "minHeightPx": 540,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "speed": {
+      "type": "number",
+      "min": 50,
+      "max": 170,
+      "default": 122,
+      "step": 1
+    },
+    "way": {
+      "type": "number",
+      "min": 40,
+      "max": 140,
+      "default": 76,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "ellipse",
+      "label": {
+        "en": "Let go from P along PR at a moderate speed, the body describes an ellipse with its foci in S and H.",
+        "es-MX": "Soltado desde P a lo largo de PR con velocidad moderada, el cuerpo describe una elipse con sus focos en S y H."
+      },
+      "params": {},
+      "file": "plates/ellipse.svg",
+      "format": "svg"
+    },
+    {
+      "id": "circle",
+      "label": {
+        "en": "At a certain speed, square to SP, the orbit is a circle.",
+        "es-MX": "A cierta velocidad, perpendicular a SP, la órbita es un círculo."
+      },
+      "params": {
+        "speed": 100,
+        "way": 90
+      },
+      "file": "plates/circle.svg",
+      "format": "svg"
+    },
+    {
+      "id": "hyperbola",
+      "label": {
+        "en": "At a great speed the orbit is an hyperbola, and the body does not come back.",
+        "es-MX": "A gran velocidad la órbita es una hipérbola, y el cuerpo no regresa."
+      },
+      "params": {
+        "speed": 160
+      },
+      "file": "plates/hyperbola.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A body is let go from P in the direction PR, and is drawn to S by a force reciprocally as the square of the distance. The other focus H lies on the line that makes with the tangent the same angle as SP. As the speed is raised the orbit is an ellipse, longer and longer, then a parabola, then an hyperbola.",
+      "es-MX": "Un cuerpo se suelta desde P en la dirección PR y es atraído hacia S por una fuerza recíprocamente como el cuadrado de la distancia. El otro foco H está en la recta que hace con la tangente el mismo ángulo que SP. Al aumentar la velocidad la órbita es una elipse, cada vez más larga, luego una parábola y luego una hipérbola."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

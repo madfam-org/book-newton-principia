@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "earth-cut-in-two",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/258",
+  "minHeightPx": 450,
+  "maxPayloadKb": 32,
+  "parameters": {
+    "cut": {
+      "type": "number",
+      "min": 10,
+      "max": 90,
+      "default": 60,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "equal-parts",
+      "label": {
+        "en": "The Earth cut by EG, and by HK at the same distance on the other side.",
+        "es-MX": "La Tierra cortada por EG, y por HK a la misma distancia del otro lado."
+      },
+      "params": {},
+      "file": "plates/equal-parts.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The Earth cut by the plane EG into a smaller part EFG and a greater part. A plane HK on the other side cuts off HKI, equal to EFG. The middle part EGKH leans to neither side, so the force of the greater part on EFG is only that of HKI, which is the force of EFG itself.",
+      "es-MX": "La Tierra cortada por el plano EG en una parte menor EFG y otra mayor. Del otro lado, el plano HK corta HKI, igual a EFG. La parte de en medio EGKH no se inclina a ningún lado, de modo que la fuerza de la parte mayor sobre EFG es sólo la de HKI, que es la misma de EFG."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

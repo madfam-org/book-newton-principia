@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "shot-from-a-mountain",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/330",
+  "minHeightPx": 545,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "speed": {
+      "type": "number",
+      "min": 10,
+      "max": 150,
+      "default": 85,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "falling",
+      "label": {
+        "en": "Shots of growing speed from the top of a mountain: each comes down farther round the Earth.",
+        "es-MX": "Tiros de velocidad creciente desde la cima de una montaña: cada uno cae más lejos."
+      },
+      "params": {
+        "speed": 85
+      },
+      "file": "plates/falling.svg",
+      "format": "svg"
+    },
+    {
+      "id": "going-round",
+      "label": {
+        "en": "With speed enough, the ball goes round the whole Earth and does not fall.",
+        "es-MX": "Con velocidad suficiente, la bala da la vuelta a la Tierra y no cae."
+      },
+      "params": {
+        "speed": 100
+      },
+      "file": "plates/going-round.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The Earth, with a mountain much higher than any there is, and the paths of balls shot level from its top with no air to stop them. A faster ball falls farther round the Earth; at a certain speed the ball never reaches the ground and goes round; at a greater speed it goes off for good.",
+      "es-MX": "La Tierra, con una montaña mucho más alta que cualquiera, y los caminos de balas tiradas a nivel desde la cima, sin ayre que las frene. La bala más veloz cae más lejos; a cierta velocidad no toca nunca el suelo y da la vuelta; a una velocidad mayor se aleja para siempre."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "ellipse-and-its-focus",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "346/308",
+  "minHeightPx": 555,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "place": {
+      "type": "number",
+      "min": 15,
+      "max": 165,
+      "default": 42,
+      "step": 1
+    },
+    "arc": {
+      "type": "number",
+      "min": 2,
+      "max": 30,
+      "default": 26,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-ellipse",
+      "label": {
+        "en": "The ellipse with its foci S and H; EP is equal to the half-axis AC.",
+        "es-MX": "La elipse con sus focos S y H; EP es igual al semieje AC."
+      },
+      "params": {},
+      "file": "plates/the-ellipse.svg",
+      "format": "svg"
+    },
+    {
+      "id": "near-the-focus",
+      "label": {
+        "en": "P near the focus S, where the force is great. EP is still equal to AC.",
+        "es-MX": "P cerca del foco S, donde la fuerza es grande. EP sigue siendo igual a AC."
+      },
+      "params": {
+        "place": 138,
+        "arc": 30
+      },
+      "file": "plates/near-the-focus.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "An ellipse with its foci S and H and its centre C. The body is in P and its next place is Q. SP cuts in E the diameter DK, which is parallel to the tangent: EP is always half of the greater axis. The strokes round the ellipse show the force to the focus S, which is reciprocally as the square of the distance: great near S, small on the far side. When Q comes to P, the square of QT is equal to L, the latus rectum, taken as many times as QR.",
+      "es-MX": "Una elipse con sus focos S y H y su centro C. El cuerpo está en P y su lugar siguiente es Q. SP corta en E el diámetro DK, paralelo a la tangente: EP es siempre la mitad del eje mayor. Los trazos alrededor de la elipse muestran la fuerza hacia el foco S, que es recíprocamente como el cuadrado de la distancia: grande cerca de S, pequeña del lado lejano. Cuando Q llega a P, el cuadrado de QT es igual a L, el lado recto, tomado tantas veces como QR."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

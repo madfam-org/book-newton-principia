@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "path-of-a-projectile",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/300",
+  "minHeightPx": 552,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "time": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 60,
+      "step": 1
+    },
+    "rise": {
+      "type": "number",
+      "min": -5,
+      "max": 26,
+      "default": 18,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "parabola",
+      "label": {
+        "en": "The throw AB, the fall AC, and the parabola AED that the body describes.",
+        "es-MX": "El tiro AB, la caída AC y la parábola AED que describe el cuerpo."
+      },
+      "params": {
+        "time": 100
+      },
+      "file": "plates/parabola.svg",
+      "format": "svg"
+    },
+    {
+      "id": "on-the-way",
+      "label": {
+        "en": "At six tenths of the time: six tenths of the throw, and thirty-six hundredths of the fall.",
+        "es-MX": "A los seis décimos del tiempo: seis décimos del tiro y treinta y seis centésimos de la caída."
+      },
+      "params": {
+        "time": 60
+      },
+      "file": "plates/on-the-way.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "By the throw alone the body would go from A to B, and by the fall alone from A to C, in the same time. The equal parts of AB are passed in equal times; the parts of AC are as the squares of the times. The body under both follows the curve AED, a parabola that touches AB in A.",
+      "es-MX": "Con el tiro solo el cuerpo iría de A a B, y con la caída sola de A a C, en el mismo tiempo. Las partes iguales de AB se pasan en tiempos iguales; las partes de AC son como los cuadrados de los tiempos. Con los dos, el cuerpo sigue la curva AED, una parábola que toca a AB en A."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

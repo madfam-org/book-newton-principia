@@ -1,0 +1,42 @@
+[
+  {
+    "id": "newton-1729",
+    "type": "book",
+    "title": "The Mathematical Principles of Natural Philosophy",
+    "author": [
+      {
+        "family": "Newton",
+        "given": "Isaac"
+      }
+    ],
+    "translator": [
+      {
+        "family": "Motte",
+        "given": "Andrew"
+      }
+    ],
+    "publisher": "Benjamin Motte",
+    "publisher-place": "London",
+    "issued": {
+      "date-parts": [
+        [
+          1729
+        ]
+      ]
+    }
+  },
+  {
+    "id": "wikisource",
+    "type": "webpage",
+    "title": "The Mathematical Principles of Natural Philosophy (1729), transcription, CC BY-SA 4.0",
+    "publisher": "Wikisource",
+    "URL": "https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1729)"
+  },
+  {
+    "id": "scan",
+    "type": "webpage",
+    "title": "The Mathematical Principles of Natural Philosophy, volume I, 1729 (scan)",
+    "publisher": "Wikimedia Commons",
+    "URL": "https://commons.wikimedia.org/wiki/File:The_Mathematical_Principles_of_Natural_Philosophy_-_1729_-_Volume_1.djvu"
+  }
+]

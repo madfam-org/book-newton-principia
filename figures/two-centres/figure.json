@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "two-centres",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/274",
+  "minHeightPx": 472,
+  "maxPayloadKb": 32,
+  "parameters": {
+    "place": {
+      "type": "number",
+      "min": -20,
+      "max": 70,
+      "default": 24,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-two",
+      "label": {
+        "en": "The centres S and R, and SG parallel to RP, which meets the tangent in G.",
+        "es-MX": "Los centros S y R, y SG paralela a RP, que encuentra la tangente en G."
+      },
+      "params": {},
+      "file": "plates/the-two.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A circle that a body P may describe about the centre of force S or about the centre R, in the same time. SG is drawn from S parallel to RP and meets the tangent in G. The force to S is to the force to R as SP taken with the square of RP is to the cube of SG.",
+      "es-MX": "Un círculo que un cuerpo P puede recorrer alrededor del centro de fuerza S o alrededor del centro R, en el mismo tiempo. SG se traza desde S paralela a RP y encuentra la tangente en G. La fuerza hacia S es a la fuerza hacia R como SP tomada con el cuadrado de RP es al cubo de SG."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

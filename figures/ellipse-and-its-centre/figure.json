@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "ellipse-and-its-centre",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "344/306",
+  "minHeightPx": 555,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "place": {
+      "type": "number",
+      "min": 15,
+      "max": 165,
+      "default": 50,
+      "step": 1
+    },
+    "arc": {
+      "type": "number",
+      "min": 3,
+      "max": 30,
+      "default": 28,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-ellipse",
+      "label": {
+        "en": "The ellipse with the diameters PG and DK, the lines QR, Qv and QT, and the points u and V.",
+        "es-MX": "La elipse con los diámetros PG y DK, las líneas QR, Qv y QT, y los puntos u y V."
+      },
+      "params": {},
+      "file": "plates/the-ellipse.svg",
+      "format": "svg"
+    },
+    {
+      "id": "at-the-short-axis",
+      "label": {
+        "en": "P at the end of the shorter axis, where the force is least.",
+        "es-MX": "P en el extremo del eje menor, donde la fuerza es la menor."
+      },
+      "params": {
+        "place": 90,
+        "arc": 12
+      },
+      "file": "plates/at-the-short-axis.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "An ellipse with its half-axes CA and CB, the body in P, its next place Q, the diameter PCG and the diameter DCK that is parallel to the tangent. The strokes round the ellipse show the force to the centre C, which is as the distance from C. All bodies drawn in this way go round in the same time, however great their ellipses.",
+      "es-MX": "Una elipse con sus semiejes CA y CB, el cuerpo en P, su lugar siguiente Q, el diámetro PCG y el diámetro DCK, paralelo a la tangente. Los trazos alrededor de la elipse muestran la fuerza hacia el centro C, que es como la distancia a C. Todos los cuerpos atraídos así dan la vuelta en el mismo tiempo, por grandes que sean sus elipses."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

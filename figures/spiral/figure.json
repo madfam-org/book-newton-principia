@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "spiral",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "340/296",
+  "minHeightPx": 547,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "turn": {
+      "type": "number",
+      "min": 0,
+      "max": 540,
+      "default": 0,
+      "step": 5
+    },
+    "angle": {
+      "type": "number",
+      "min": 70,
+      "max": 88,
+      "default": 80,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "first-place",
+      "label": {
+        "en": "The spiral, with the body in P and the small figure SPRQT.",
+        "es-MX": "La espiral, con el cuerpo en P y la figura pequeña SPRQT."
+      },
+      "params": {},
+      "file": "plates/first-place.svg",
+      "format": "svg"
+    },
+    {
+      "id": "farther-in",
+      "label": {
+        "en": "Farther in: the same figure, smaller.",
+        "es-MX": "Más adentro: la misma figura, más pequeña."
+      },
+      "params": {
+        "turn": 215
+      },
+      "file": "plates/farther-in.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A spiral that cuts all its radii at the same angle and winds in upon S without end. P is the body, Q its next place, PR the tangent. As the body goes in, the small figure SPRQT keeps its shape and only shrinks. From this it follows that the force is reciprocally as the cube of the distance SP.",
+      "es-MX": "Una espiral que corta a todos sus radios con el mismo ángulo y se enrolla sin fin sobre S. P es el cuerpo, Q su lugar siguiente, PR la tangente. Conforme entra el cuerpo, la figura pequeña SPRQT conserva su forma y sólo se encoge. De ahí se sigue que la fuerza es recíprocamente como el cubo de la distancia SP."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

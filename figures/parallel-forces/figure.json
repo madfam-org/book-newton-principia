@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "parallel-forces",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "350/206",
+  "minHeightPx": 374,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "place": {
+      "type": "number",
+      "min": 104,
+      "max": 160,
+      "default": 124,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "half-circle",
+      "label": {
+        "en": "The half-circle, with the ordinates PM and QN produced towards the far centre S.",
+        "es-MX": "El medio círculo, con las ordenadas PM y QN prolongadas hacia el centro lejano S."
+      },
+      "params": {},
+      "file": "plates/half-circle.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A body P moves in half a circle, drawn always downwards along parallel lines, as if to a centre S without end far. PM is its height above the diameter. The strokes show the force at each place: it is reciprocally as the cube of PM, and grows without bound where the curve comes down to the diameter.",
+      "es-MX": "Un cuerpo P se mueve en medio círculo, atraído siempre hacia abajo por líneas paralelas, como hacia un centro S infinitamente lejano. PM es su altura sobre el diámetro. Los trazos muestran la fuerza en cada lugar: es recíprocamente como el cubo de PM, y crece sin límite donde la curva baja al diámetro."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}
